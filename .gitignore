@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data (students download their own)
+data/
+*.csv
+*.tsv
+*.parquet
+!requirements.txt
+
+# Models (can be large)
+*.pkl
+*.joblib
+*.pt
+*.pth
+models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

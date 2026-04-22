@@ -1,0 +1,6 @@
+streamlit
+numpy
+scikit-learn
+joblib
+torch
+lightgbm==4.6.0
